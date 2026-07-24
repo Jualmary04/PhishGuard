@@ -1,0 +1,23 @@
+From: "Chase Bank Online" <chase-security@chase-login-update.com>
+To: target-analyst@enterprise.com
+Subject: ACTION REQUIRED: Suspicious Charge on Debit Card
+Date: Tue, 30 Jun 2026 12:00:00 +0000
+Message-ID: <chase-alert-893021@chase-login-update.com>
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+Received: from chase-login-update.com (192.0.2.78) by mx.enterprise.com; Tue, 30 Jun 2026 12:00:00 +0000
+Received-SPF: fail (google.com: domain of chase-security@chase-login-update.com does not designate 192.0.2.78 as permitted sender)
+Authentication-Results: mx.enterprise.com; spf=fail; dkim=none; dmarc=fail
+
+Dear Customer,
+
+We detected an unusual transaction of $1,289.00 on your debit card ending in 4920 at 11:45 AM. 
+
+If this was not you, you MUST immediately secure your account and dispute the charge to prevent funds from being permanently withdrawn.
+
+Verify and secure your card now at:
+http://chase-login-update.com/dispute/debit-card
+
+Thank you,
+Chase Security Operations
