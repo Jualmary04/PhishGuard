@@ -85,6 +85,11 @@ On startup, the system automatically initializes the database tables and seeds i
 ---
 
 ## Key Features
+<img width="1902" height="1005" alt="Screenshot 2026-07-24 101642" src="https://github.com/user-attachments/assets/e82ca641-b73e-47ad-9269-d0bc4e5d5574" />
+<img width="1882" height="1017" alt="Screenshot 2026-07-24 101721" src="https://github.com/user-attachments/assets/363aae4d-a398-4c3c-ad42-76fdf993826d" />
+
+
+
 
 1. **Envelope Header Parsing**: Extracts SPF, DKIM, DMARC auth results, originating sending IP, message IDs, received chain jumps, and flag mismatches in Return-Path.
 2. **URL Safety Analyzer**: Inspects links for HTTPS protocols, domain registration age, typosquatting checks (impersonating domains like `micros0ft`), WHOIS, Google Safe Browsing reputation verdicts, and redirect chains.
