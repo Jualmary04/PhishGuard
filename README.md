@@ -1,3 +1,6 @@
+
+<img width="531" height="197" alt="image" src="https://github.com/user-attachments/assets/0d9b864c-929c-4ee0-b0cc-7f1e40e55a6d" />
+
 # PhishGuard AI - Enterprise SOC Triage Platform
 
 PhishGuard AI is a modern, full-stack phishing email triage and threat analysis platform. It provides Security Operations Center (SOC) analysts with a centralized interface to upload suspicious emails, parse headers and attachments, perform AI-powered threat analysis, map detected patterns to the MITRE ATT&CK matrix, generate case tickets, and export detailed forensic reports.
